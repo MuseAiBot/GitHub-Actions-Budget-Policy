@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use GitHub-Actions-Budget-Policy, please cite it as below."
+type: software
+title: GitHub-Actions-Budget-Policy
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "GitHub Actions Budget Policy - a policy, template library, audit toolkit, and static reference site for controlling Actions quota before CI becomes a surprise."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/GitHub-Actions-Budget-Policy"
+url: "https://museaibot.github.io/GitHub-Actions-Budget-Policy/"
+license: MIT
+keywords:
+  - museai
+  - museaibot
