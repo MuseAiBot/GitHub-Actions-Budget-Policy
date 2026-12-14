@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=GitHub-Actions-Budget-Policy&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="GitHub-Actions-Budget-Policy banner" />
+
 # GitHub-Actions-Budget-Policy
 
 ![Github Actions Budget Policy](assets/hero.svg)
