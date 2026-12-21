@@ -2,7 +2,7 @@
 
 # GitHub-Actions-Budget-Policy
 
-![Github Actions Budget Policy](assets/hero.svg)
+
 > GitHub Actions Budget Policy - a policy, template library, audit toolkit, and static reference site for controlling Actions quota before CI becomes a surprise.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
